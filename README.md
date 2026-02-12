@@ -1,7 +1,7 @@
 ## Hi jay here 👋
 
 - 🧠 MCA from Manipal University Jaipur
-- 🔭 I’m currently working on buiding robust software system.
+- 🔭 I’m currently working on building robust software system.
 - 🌱 I’m currently learning to Devops and AI driven software devolpment skills.
 - 🤖 better problem solver then a code scripter.
 - ♾️ connect with me for tech news and problem solving updates - " www.linkedin.com/in/-Connect-with-Jay "
